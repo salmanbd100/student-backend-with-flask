@@ -1,0 +1,60 @@
+# =========================
+# Python / Flask
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+instance/
+*.sqlite3
+.env
+.env.*
+.envrc
+*.log
+.mypy_cache/
+.pytest_cache/
+.cache/
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+.ENV/
+
+# Flask specific
+*.pid
+*.mo
+*.pot
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+.DS_Store?
+.fseventsd
+.apdisk
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+.history/
+*.code-workspace
+
+# =========================
+# Others
+# =========================
+coverage/
+htmlcov/
+dist/
+build/
+*.egg-info/
